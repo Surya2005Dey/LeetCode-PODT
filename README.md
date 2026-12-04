@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1189-maximum-number-of-balloons) |
 | [1833-maximum-ice-cream-bars](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1833-maximum-ice-cream-bars) |
 | [2029-stone-game-ix](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/2029-stone-game-ix) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1357-apply-discount-every-n-orders) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0257-binary-tree-paths) |
 | [0316-remove-duplicate-letters](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0316-remove-duplicate-letters) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0383-ransom-note) |
 | [0647-palindromic-substrings](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0647-palindromic-substrings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1021-remove-outermost-parentheses) |

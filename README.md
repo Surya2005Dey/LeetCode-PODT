@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0389-find-the-difference) |
 | [1189-maximum-number-of-balloons](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1357-apply-discount-every-n-orders) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0389-find-the-difference) |
 | [0647-palindromic-substrings](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0647-palindromic-substrings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1021-remove-outermost-parentheses) |
@@ -336,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0389-find-the-difference) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |

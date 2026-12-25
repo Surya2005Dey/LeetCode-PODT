@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/1201-ugly-number-iii) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0257-binary-tree-paths) |
+| [0672-bulb-switcher-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0672-bulb-switcher-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/0672-bulb-switcher-ii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Surya2005Dey/LeetCode-PODT/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
